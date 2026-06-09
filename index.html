@@ -1,0 +1,194 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>BRANDØSTINATO</title>
+<meta name="description" content="BRANDØSTINATO — DJ Swing, Oldies & Rock'n'Roll. Pianiste, chanteur, compositeur.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@400;600;700&family=Jost:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+  :root{
+    --navy:#0E1A2C;
+    --navy-2:#14263E;
+    --gold:#C9A24B;
+    --gold-bright:#E7CB7E;
+    --ivory:#F2ECDD;
+    --muted:#93A2B8;
+  }
+  *{box-sizing:border-box;margin:0;padding:0;}
+  html,body{height:100%;}
+  body{
+    font-family:'Jost',sans-serif;
+    background:
+      radial-gradient(120% 90% at 50% 18%, #1a304d 0%, var(--navy) 55%, #0a1422 100%);
+    color:var(--ivory);
+    min-height:100%;
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    padding:28px 18px;
+    -webkit-font-smoothing:antialiased;
+  }
+
+  .card{
+    position:relative;
+    width:100%;
+    max-width:440px;
+    padding:46px 30px 34px;
+    text-align:center;
+  }
+  /* deco double-rule frame */
+  .card::before,
+  .card::after{
+    content:"";
+    position:absolute;
+    pointer-events:none;
+  }
+  .card::before{
+    inset:0;
+    border:1px solid var(--gold);
+    opacity:.55;
+  }
+  .card::after{
+    inset:7px;
+    border:1px solid var(--gold);
+    opacity:.28;
+  }
+
+  /* deco fan / sunburst centerpiece */
+  .fan{
+    width:64px;height:34px;margin:0 auto 22px;
+    display:block;
+    opacity:0;
+    animation:rise .9s ease .05s forwards;
+  }
+  .fan line{stroke:var(--gold);stroke-width:1;}
+
+  .eyebrow{
+    font-family:'Jost',sans-serif;
+    font-weight:400;
+    font-size:11px;
+    letter-spacing:.38em;
+    color:var(--gold);
+    text-transform:uppercase;
+    margin-bottom:20px;
+    padding-left:.38em;
+    opacity:0;
+    animation:rise .9s ease .15s forwards;
+  }
+
+  .wordmark{
+    font-family:'Cinzel',serif;
+    font-weight:700;
+    font-size:clamp(26px,8.5vw,40px);
+    letter-spacing:.04em;
+    line-height:1.05;
+    color:var(--ivory);
+    margin-bottom:14px;
+    opacity:0;
+    animation:rise 1s ease .25s forwards;
+  }
+  .wordmark .o{ color:var(--gold-bright); }
+
+  .roles{
+    font-weight:300;
+    font-size:13px;
+    letter-spacing:.14em;
+    color:var(--muted);
+    text-transform:uppercase;
+    margin-bottom:34px;
+    opacity:0;
+    animation:rise 1s ease .35s forwards;
+  }
+
+  .links{ display:flex; flex-direction:column; gap:12px; }
+  .btn{
+    display:flex;
+    align-items:center;
+    justify-content:center;
+    min-height:52px;
+    padding:0 18px;
+    font-family:'Jost',sans-serif;
+    font-weight:400;
+    font-size:14px;
+    letter-spacing:.18em;
+    text-transform:uppercase;
+    text-decoration:none;
+    border:1px solid var(--gold);
+    color:var(--gold-bright);
+    background:transparent;
+    transition:background .25s ease, color .25s ease, transform .15s ease;
+    opacity:0;
+    animation:rise .8s ease forwards;
+  }
+  .btn:hover{ background:rgba(201,162,75,.12); }
+  .btn:focus-visible{ outline:2px solid var(--gold-bright); outline-offset:3px; }
+  .btn:active{ transform:translateY(1px); }
+  .btn.primary{
+    background:var(--gold);
+    color:var(--navy);
+    font-weight:500;
+    border-color:var(--gold);
+  }
+  .btn.primary:hover{ background:var(--gold-bright); }
+
+  .links .btn:nth-child(1){ animation-delay:.45s; }
+  .links .btn:nth-child(2){ animation-delay:.53s; }
+  .links .btn:nth-child(3){ animation-delay:.61s; }
+  .links .btn:nth-child(4){ animation-delay:.69s; }
+
+  .foot{
+    margin-top:32px;
+    font-weight:300;
+    font-size:12px;
+    letter-spacing:.06em;
+    color:var(--muted);
+    line-height:1.9;
+    opacity:0;
+    animation:rise 1s ease .8s forwards;
+  }
+  .foot a{ color:var(--muted); text-decoration:none; border-bottom:1px solid rgba(147,162,184,.3); }
+  .foot a:hover{ color:var(--gold-bright); }
+
+  @keyframes rise{
+    from{ opacity:0; transform:translateY(10px); }
+    to{ opacity:1; transform:translateY(0); }
+  }
+  @media (prefers-reduced-motion:reduce){
+    *{ animation:none !important; }
+    .fan,.eyebrow,.wordmark,.roles,.btn,.foot{ opacity:1; }
+  }
+</style>
+</head>
+<body>
+  <main class="card">
+    <svg class="fan" viewBox="0 0 64 34" aria-hidden="true">
+      <line x1="32" y1="34" x2="32" y2="2"/>
+      <line x1="32" y1="34" x2="20" y2="5"/>
+      <line x1="32" y1="34" x2="44" y2="5"/>
+      <line x1="32" y1="34" x2="9"  y2="12"/>
+      <line x1="32" y1="34" x2="55" y2="12"/>
+      <line x1="32" y1="34" x2="2"  y2="22"/>
+      <line x1="32" y1="34" x2="62" y2="22"/>
+    </svg>
+
+    <h1 class="wordmark">BRAND<span class="o">Ø</span>STINATO</h1>
+
+    <p class="roles">Chanteur · DJ · Pianiste · Compositeur</p>
+
+    <nav class="links">
+      <a class="btn primary" href="mailto:b.spedicato@me.com">Booking</a>
+      <a class="btn" href="tel:+33647720865">Appeler</a>
+      <a class="btn" href="https://instagram.com/brandostinato" target="_blank" rel="noopener">Instagram</a>
+      <a class="btn" href="https://youtube.com/@brandostinato" target="_blank" rel="noopener">YouTube</a>
+    </nav>
+
+    <p class="foot">
+      <a href="mailto:b.spedicato@me.com">b.spedicato@me.com</a><br>
+      +33 6 47 72 08 65 · France
+    </p>
+  </main>
+</body>
+</html>
